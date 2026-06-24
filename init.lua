@@ -20,10 +20,10 @@ end
 require("options")
 require("keymaps")
 
--- load lsp
-require("lsp")
-
 -- load packages
 require("lz.n").load("plugins")
+
+-- load lsp
+require("lsp")
 
 require("autocmds")

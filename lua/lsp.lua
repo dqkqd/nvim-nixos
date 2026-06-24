@@ -162,6 +162,26 @@ vim.lsp.config("svelteserver", {
   },
 })
 
+vim.lsp.config("yamlls", {
+  cmd = { "yaml-language-server", "--stdio" },
+  filetypes = { "yaml", "yaml.docker-compose", "yaml.gitlab", "yaml.helm-values" },
+  root_markers = { ".git" },
+  settings = {
+    -- https://github.com/redhat-developer/vscode-redhat-telemetry#how-to-disable-telemetry-reporting
+    redhat = { telemetry = { enabled = false } },
+    -- formatting disabled by default in yaml-language-server; enable it
+    yaml = { format = { enable = true } },
+    schemaStore = {
+      -- Must disable built-in schemaStore support to use
+      -- schemas from SchemaStore.nvim plugin
+      enable = false,
+      -- Avoid TypeError: Cannot read properties of undefined (reading 'length')
+      url = "",
+    },
+    schemas = require("schemastore").yaml.schemas(),
+  },
+})
+
 -- enable
 vim.lsp.enable({
   "nixd",
@@ -173,6 +193,7 @@ vim.lsp.enable({
   "jsonls",
   "tsgo",
   "svelteserver",
+  "yamlls",
 })
 
 vim.lsp.inlay_hint.enable(true)

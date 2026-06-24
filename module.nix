@@ -45,9 +45,13 @@ inputs: {
         nixd
         alejandra
         deadnix
+
+        # yaml
+        yaml-language-server
       ];
       lazy = true;
       data = with pkgs.vimPlugins; [
+        SchemaStore-nvim
         auto-session
         blink-cmp
         bufferline-nvim
