@@ -59,6 +59,7 @@ inputs: {
         conform-nvim
         crates-nvim
         fidget-nvim
+        friendly-snippets
         gitsigns-nvim
         img-clip-nvim
         lazydev-nvim
