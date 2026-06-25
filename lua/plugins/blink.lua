@@ -1,5 +1,6 @@
 return {
   "blink.cmp",
+  event = { "BufReadPre", "BufNewFile" },
   after = function()
     require("blink.cmp").setup({
       keymap = {
