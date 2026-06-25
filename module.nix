@@ -51,6 +51,7 @@ inputs: {
       ];
       lazy = true;
       data = with pkgs.vimPlugins; [
+        nvim-ts-autotag
         SchemaStore-nvim
         auto-session
         blink-cmp
