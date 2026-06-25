@@ -7,6 +7,9 @@ return {
       nix = { "deadnix" },
       lua = { "luacheck" },
       toml = { "tombi" },
+      javascript = { "eslint" },
+      typescript = { "eslint" },
+      svelte = { "eslint" },
       markdown = { "markdownlint-cli2" },
     }
     vim.api.nvim_create_autocmd({ "BufWritePost", "BufReadPost" }, {
