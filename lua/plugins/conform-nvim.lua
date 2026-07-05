@@ -39,6 +39,7 @@ return {
         scss = { "biome" },
         svelte = { "biome" },
         just = { "just" },
+        html = { "biome" },
         ["markdown"] = { "prettier", "markdownlint-cli2", "markdown-toc" },
         ["markdown.mdx"] = { "prettier", "markdownlint-cli2", "markdown-toc" },
       },
