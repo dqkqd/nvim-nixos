@@ -38,6 +38,8 @@ inputs: {
         markdownlint-cli2
         markdown-toc
 
+        biome
+
         # css
         vscode-langservers-extracted
 
