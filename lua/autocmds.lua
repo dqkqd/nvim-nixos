@@ -54,3 +54,14 @@ vim.api.nvim_create_autocmd("BufReadPost", {
     end
   end,
 })
+
+vim.api.nvim_create_autocmd("VimEnter", {
+  callback = function()
+    -- only restore if nvim was called without file args
+    if vim.fn.argc() == 0 then
+      -- https://github.com/folke/persistence.nvim#-usage
+      require("persistence").load()
+    end
+  end,
+  nested = true,
+})
