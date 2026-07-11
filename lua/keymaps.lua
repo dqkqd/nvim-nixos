@@ -64,5 +64,10 @@ end
 set("n", "<leader>cd", vim.diagnostic.open_float, { desc = "Line Diagnostics" })
 set("n", "]d", diagnostic_goto(true), { desc = "Next Diagnostic" })
 set("n", "[d", diagnostic_goto(false), { desc = "Prev Diagnostic" })
+
+
+-- grugfar
+set({ 'n', 'x' }, '<leader>sr', function() require('grug-far').open() end, { desc = 'grug-far: Search within range' })
+
 -- stylua: ignore end
 -- luacheck: pop

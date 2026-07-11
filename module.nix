@@ -53,7 +53,6 @@ inputs: {
       ];
       lazy = true;
       data = with pkgs.vimPlugins; [
-        nvim-ts-autotag
         SchemaStore-nvim
         auto-session
         blink-cmp
@@ -64,6 +63,7 @@ inputs: {
         fidget-nvim
         friendly-snippets
         gitsigns-nvim
+        grug-far-nvim
         img-clip-nvim
         lazydev-nvim
         lualine-nvim
@@ -73,6 +73,7 @@ inputs: {
         multicursor-nvim
         nvim-lint
         nvim-treesitter.withAllGrammars
+        nvim-ts-autotag
         nvim-web-devicons
         obsidian-nvim
         rustaceanvim
