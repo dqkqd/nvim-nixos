@@ -38,7 +38,7 @@ inputs: {
         markdownlint-cli2
         markdown-toc
 
-        biome
+        dprint
 
         # css
         vscode-langservers-extracted
