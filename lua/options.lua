@@ -17,6 +17,7 @@ opt.number = true -- Make line numbers default
 opt.relativenumber = true -- Relative line numbers
 opt.scrolloff = 4 -- Minimal number of screen lines to keep above and below the cursor.
 opt.shiftwidth = 2 -- Size of an indent
+opt.sessionoptions = "blank,buffers,curdir,folds,help,tabpages,winsize,winpos,terminal,localoptions"
 opt.signcolumn = "yes" -- Keep signcolumn on by default
 opt.smartcase = true -- Don't ignore case with capitals
 opt.smartindent = true -- Insert indents automatically

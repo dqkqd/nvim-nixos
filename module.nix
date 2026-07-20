@@ -54,6 +54,7 @@ inputs: {
       lazy = true;
       data = with pkgs.vimPlugins; [
         SchemaStore-nvim
+        auto-session
         blink-cmp
         bufferline-nvim
         catppuccin-nvim
