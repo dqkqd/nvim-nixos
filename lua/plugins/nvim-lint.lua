@@ -11,6 +11,7 @@ return {
       typescript = { "eslint" },
       svelte = { "eslint" },
       markdown = { "markdownlint-cli2" },
+      go = { "golangcilint" },
     }
     vim.api.nvim_create_autocmd({ "BufWritePost", "BufReadPost" }, {
       callback = function()

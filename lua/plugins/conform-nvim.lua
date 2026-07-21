@@ -44,6 +44,7 @@ return {
         html = { "dprint" },
         ["markdown"] = { "dprint", "markdownlint-cli2", "markdown-toc" },
         ["markdown.mdx"] = { "dprint", "markdownlint-cli2", "markdown-toc" },
+        go = { "goimports", "gofumpt" },
       },
 
       format_on_save = {
