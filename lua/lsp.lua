@@ -46,10 +46,6 @@ vim.lsp.config("jsonls", {
           fileMatch = { "tsconfig*.json" },
           url = "https://json.schemastore.org/tsconfig.json",
         },
-        {
-          fileMatch = { "manifest.json" },
-          url = "https://raw.githubusercontent.com/dqkqd/schemastore/refs/heads/push-kztzllsqstyp/src/schemas/json/webextension.json",
-        },
       },
       validate = { enable = true },
     },
