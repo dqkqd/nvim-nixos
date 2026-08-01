@@ -31,6 +31,7 @@ set("i", "<C-p>", "<C-r><C-p>+", { noremap = true, silent = true, desc = "Paste 
 set("x", "<leader>P", '"_dP', { noremap = true, silent = true, desc = "Paste over selection without erasing unnamed register" })
 set("n", "<leader>ca", vim.lsp.buf.code_action, { desc = "Code action" })
 set("n", "<leader>cr", vim.lsp.buf.rename, { desc = "Rename" })
+set("n", "gi", vim.lsp.buf.implementation, { desc = "Go to implementation" })
 
 -- Tabs
 set("n", "<leader>bl", "<cmd>BufferLineCloseRight<cr>", { desc = "Delete Buffers to the Right" })
