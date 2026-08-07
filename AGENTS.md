@@ -12,7 +12,7 @@ Personal Neovim configuration packaged as a Nix flake using [nix-wrapper-modules
 | `init.lua` | Entry point: enables bytecode cache, sets up `_G.nixInfo` fallback, requires core modules, loads plugins via `lz.n` |
 | `lua/options.lua` | Vim options, diagnostics config |
 | `lua/keymaps.lua` | Global keymaps (leader = space) |
-| `lua/autocmds.lua` | Autocommand groups (yank highlight, spell/wrap for text files, readonly outside cwd) |
+| `lua/autocmds.lua` | Autocommand groups (yank highlight, spell/wrap for text files) |
 | `lua/lsp.lua` | Native `vim.lsp.config` definitions and `vim.lsp.enable` calls (no lspconfig) |
 | `lua/plugins/*.lua` | Per-plugin `lz.n` spec tables: each returns `{ "plugin.name", ...keys/events/after }` |
 
