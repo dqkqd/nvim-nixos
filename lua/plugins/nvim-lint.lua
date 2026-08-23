@@ -12,6 +12,7 @@ return {
       svelte = { "eslint" },
       markdown = { "markdownlint-cli2" },
       go = { "golangcilint" },
+      elixir = { "credo" },
     }
     vim.api.nvim_create_autocmd({ "BufWritePost", "BufReadPost" }, {
       callback = function()
