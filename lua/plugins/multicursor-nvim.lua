@@ -6,7 +6,7 @@ return {
     mc.setup()
 
     -- stylua: ignore start
-    vim.keymap.set({"n", "x"}, "<leader>l", function() mc.lineAddCursor(1) end, { desc = "Add cursor down" })
+    vim.keymap.set({"n", "x"}, "<leader>j", function() mc.lineAddCursor(1) end, { desc = "Add cursor down" })
     vim.keymap.set({"n", "x"}, "<leader>n", function() mc.matchAddCursor(1) end, { desc = "Add match cursor down" })
     vim.keymap.set({"n", "x"}, "<leader>ma", function() mc.matchAllAddCursors() end, { desc = "Add match cursor down" })
     -- stylua: ignore end
