@@ -49,7 +49,8 @@ return {
       },
 
       format_on_save = {
-        timeout_ms = 500,
+        -- mix format boots the BEAM VM (~1-2s), needs more than the default
+        timeout_ms = 3000,
         lsp_format = "never",
       },
     })
