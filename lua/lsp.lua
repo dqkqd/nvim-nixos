@@ -128,13 +128,13 @@ vim.lsp.config("tsgo", {
           suppressWhenArgumentMatchesName = true,
         },
         parameterTypes = {
-          enabled = true,
+          enabled = false,
         },
         propertyDeclarationTypes = {
           enabled = true,
         },
         variableTypes = {
-          enabled = true,
+          enabled = false,
         },
       },
     },
