@@ -50,6 +50,10 @@ inputs: {
 
         # yaml
         yaml-language-server
+
+        # haskell
+        fourmolu
+        hlint
       ];
       lazy = true;
       data = with pkgs.vimPlugins; [

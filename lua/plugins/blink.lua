@@ -8,7 +8,7 @@ return {
         ["<C-y>"] = { "select_and_accept" },
       },
       sources = {
-        default = { "lsp", "path", "snippets", "buffer", "omni" },
+        default = { "lsp", "path", "snippets", "buffer" },
       },
       signature = { enabled = true },
       completion = {

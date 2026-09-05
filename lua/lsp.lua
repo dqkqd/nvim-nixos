@@ -231,6 +231,20 @@ vim.lsp.config("elixir-ls", {
   end,
 })
 
+vim.lsp.config("hls", {
+  cmd = { "haskell-language-server-wrapper", "--lsp" },
+  filetypes = { "haskell", "lhaskell", "cabal", "cabalproject" },
+  on_attach = function(client, bufnr)
+    -- HLS's importLens/explicit-fields plugins don't support .cabal files,
+    -- so disable code actions and inlay hints there to stop repeated errors.
+    local ft = vim.bo[bufnr].filetype
+    if ft == "cabal" or ft == "cabalproject" then
+      client.server_capabilities.codeActionProvider = false
+      client.server_capabilities.inlayHintProvider = false
+    end
+  end,
+})
+
 -- enable
 vim.lsp.enable({
   "clangd",
@@ -245,6 +259,8 @@ vim.lsp.enable({
   "tsgo",
   "yamlls",
   "elixir-ls",
+  "hls",
 })
 
 vim.lsp.inlay_hint.enable(true)
+

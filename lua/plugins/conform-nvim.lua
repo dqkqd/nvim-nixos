@@ -46,6 +46,7 @@ return {
         ["markdown.mdx"] = { "dprint", "markdownlint-cli2", "markdown-toc" },
         go = { "goimports", "gofumpt" },
         elixir = { "mix" },
+        haskell = { "fourmolu" },
       },
 
       format_on_save = {

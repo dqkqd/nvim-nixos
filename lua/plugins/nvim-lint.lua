@@ -13,6 +13,7 @@ return {
       markdown = { "markdownlint-cli2" },
       go = { "golangcilint" },
       elixir = { "credo" },
+      haskell = { "hlint" },
     }
     vim.api.nvim_create_autocmd({ "BufWritePost", "BufReadPost" }, {
       callback = function()
