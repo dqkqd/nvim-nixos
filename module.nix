@@ -50,6 +50,7 @@ inputs: {
 
         # yaml
         yaml-language-server
+        yamlfmt
 
         # haskell
         fourmolu

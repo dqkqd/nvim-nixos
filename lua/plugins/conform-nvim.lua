@@ -47,6 +47,7 @@ return {
         go = { "goimports", "gofumpt" },
         elixir = { "mix" },
         haskell = { "fourmolu" },
+        yaml = { "yamlfmt" },
       },
 
       format_on_save = {
