@@ -14,7 +14,7 @@ set("n", "N", "Nzzzv", { desc = "Previous Search Result" })
 set("n", "<leader><leader>[", "<cmd>bprev<CR>", { desc = "Previous buffer" })
 set("n", "<leader><leader>]", "<cmd>bnext<CR>", { desc = "Next buffer" })
 set("n", "<leader><leader>l", "<cmd>b#<CR>", { desc = "Last buffer" })
-set("n", "<leader><leader>d", "<cmd>bdelete<CR>", { desc = "delete buffer" })
+set("n", "<leader>w", "<cmd>bdelete<CR>", { desc = "delete buffer" })
 
 -- Remap for dealing with word wrap
 set("n", "k", "v:count == 0 ? 'gk' : 'k'", { expr = true, silent = true })
