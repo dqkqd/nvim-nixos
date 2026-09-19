@@ -58,6 +58,12 @@ vim.lsp.config("tombi", {
   root_markers = { "tombi.toml", "pyproject.toml", ".git" },
 })
 
+vim.lsp.config("cmake", {
+  cmd = { "cmake-language-server" },
+  filetypes = { "cmake" },
+  root_markers = { ".git", "build", "CMakeLists.txt" },
+})
+
 vim.lsp.config("clangd", {
   cmd = {
     "clangd",
@@ -248,6 +254,7 @@ vim.lsp.config("hls", {
 -- enable
 vim.lsp.enable({
   "clangd",
+  "cmake",
   "cssls",
   "gopls",
   "jsonls",
