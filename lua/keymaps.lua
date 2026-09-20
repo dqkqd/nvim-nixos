@@ -33,6 +33,22 @@ set("n", "<leader>ca", vim.lsp.buf.code_action, { desc = "Code action" })
 set("n", "<leader>cr", vim.lsp.buf.rename, { desc = "Rename" })
 set("n", "gi", vim.lsp.buf.implementation, { desc = "Go to implementation" })
 
+-- switch between .c, .cpp and .h via clangd's textDocument/switchSourceHeader extension
+set("n", "<leader>ch", function()
+  local clients = vim.lsp.get_clients({ bufnr = 0, name = "clangd" })
+  if #clients == 0 then
+    vim.notify("clangd not attached")
+    return
+  end
+  clients[1]:request("textDocument/switchSourceHeader", { uri = vim.uri_from_bufnr(0) }, function(err, result)
+    if err or not result or result == "" then
+      vim.notify("No corresponding source/header file")
+    else
+      vim.cmd.edit(vim.uri_to_fname(result))
+    end
+  end)
+end, { desc = "Switch between .c and .h" })
+
 -- Tabs
 set("n", "<leader>bl", "<cmd>BufferLineCloseRight<cr>", { desc = "Delete Buffers to the Right" })
 set("n", "<leader>bh", "<cmd>BufferLineCloseLeft<cr>", { desc = "Delete Buffers to the Left" })
