@@ -171,16 +171,19 @@ vim.lsp.config("yamlls", {
   settings = {
     -- https://github.com/redhat-developer/vscode-redhat-telemetry#how-to-disable-telemetry-reporting
     redhat = { telemetry = { enabled = false } },
-    -- formatting disabled by default in yaml-language-server; enable it
-    yaml = { format = { enable = true } },
-    schemaStore = {
-      -- Must disable built-in schemaStore support to use
-      -- schemas from SchemaStore.nvim plugin
-      enable = false,
-      -- Avoid TypeError: Cannot read properties of undefined (reading 'length')
-      url = "",
+    yaml = {
+      -- formatting disabled by default in yaml-language-server; enable it
+      format = { enable = true },
+      validate = true,
+      schemaStore = {
+        -- Must disable built-in schemaStore support to use
+        -- schemas from SchemaStore.nvim plugin
+        enable = false,
+        -- Avoid TypeError: Cannot read properties of undefined (reading 'length')
+        url = "",
+      },
+      schemas = require("schemastore").yaml.schemas(),
     },
-    schemas = require("schemastore").yaml.schemas(),
   },
 })
 
@@ -270,4 +273,3 @@ vim.lsp.enable({
 })
 
 vim.lsp.inlay_hint.enable(true)
-
