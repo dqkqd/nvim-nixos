@@ -30,7 +30,7 @@ return {
         lua = { "stylua" },
         c = { "clang-format" },
         cpp = { "clang-format" },
-        cmake = { "cmake-format" },
+        cmake = { "cmake_format" },
         rust = { "rustfmt" },
         json = { "dprint" },
         jsonc = { "dprint" },

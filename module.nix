@@ -55,6 +55,8 @@ inputs: {
         # haskell
         fourmolu
         hlint
+
+        cmake-format
       ];
       lazy = true;
       data = with pkgs.vimPlugins; [
