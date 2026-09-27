@@ -57,6 +57,10 @@ inputs: {
         hlint
 
         cmake-format
+
+        # python
+        ty
+        ruff
       ];
       lazy = true;
       data = with pkgs.vimPlugins; [

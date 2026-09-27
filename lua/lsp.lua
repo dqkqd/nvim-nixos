@@ -254,6 +254,31 @@ vim.lsp.config("hls", {
   end,
 })
 
+vim.lsp.config("ty", {
+  cmd = { "ty", "server" },
+  filetypes = { "python" },
+  -- fall back to the file's directory for bare single-file scripts
+  root_dir = function(bufnr, on_dir)
+    local fname = vim.api.nvim_buf_get_name(bufnr)
+    on_dir(vim.fs.root(fname, { "ty.toml", "pyproject.toml", "setup.py", "setup.cfg", "requirements.txt", ".git" })
+      or vim.fs.dirname(fname))
+  end,
+})
+
+vim.lsp.config("ruff", {
+  cmd = { "ruff", "server" },
+  filetypes = { "python" },
+  root_dir = function(bufnr, on_dir)
+    local fname = vim.api.nvim_buf_get_name(bufnr)
+    on_dir(vim.fs.root(fname, { "pyproject.toml", "ruff.toml", ".ruff.toml", ".git" }) or vim.fs.dirname(fname))
+  end,
+  on_attach = function(client, _)
+    -- ty owns hover, conform owns formatting
+    client.server_capabilities.hoverProvider = false
+    client.server_capabilities.documentFormattingProvider = false
+  end,
+})
+
 -- enable
 vim.lsp.enable({
   "clangd",
@@ -270,6 +295,8 @@ vim.lsp.enable({
   "yamlls",
   "elixir-ls",
   "hls",
+  "ty",
+  "ruff",
 })
 
 vim.lsp.inlay_hint.enable(true)

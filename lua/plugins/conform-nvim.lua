@@ -48,6 +48,7 @@ return {
         go = { "goimports", "gofumpt" },
         elixir = { "mix" },
         haskell = { "fourmolu" },
+        python = { "ruff_organize_imports", "ruff_format" },
         yaml = { "yamlfmt" },
       },
 
