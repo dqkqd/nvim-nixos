@@ -65,6 +65,9 @@ inputs: {
         # typst
         tinymist
         typstyle
+
+        # toml
+        tombi
       ];
       lazy = true;
       data = with pkgs.vimPlugins; [
