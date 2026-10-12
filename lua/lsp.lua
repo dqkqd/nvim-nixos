@@ -254,6 +254,17 @@ vim.lsp.config("hls", {
   end,
 })
 
+vim.lsp.config("typos_lsp", {
+  cmd = { "typos-lsp" },
+  root_dir = function(bufnr, on_dir)
+    local fname = vim.api.nvim_buf_get_name(bufnr)
+    on_dir(
+      vim.fs.root(fname, { "typos.toml", "_typos.toml", ".typos.toml", "pyproject.toml", "Cargo.toml" })
+        or vim.fs.dirname(fname)
+    )
+  end,
+})
+
 vim.lsp.config("tinymist", {
   cmd = { "tinymist" },
   filetypes = { "typst" },
@@ -310,6 +321,7 @@ vim.lsp.enable({
   "ty",
   "ruff",
   "tinymist",
+  "typos_lsp",
 })
 
 vim.lsp.inlay_hint.enable(true)

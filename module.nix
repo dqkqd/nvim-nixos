@@ -69,6 +69,9 @@ inputs: {
 
         # toml
         tombi
+
+        # spellcheck
+        typos-lsp
       ];
       lazy = true;
       data = with pkgs.vimPlugins; [
