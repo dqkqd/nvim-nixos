@@ -254,14 +254,26 @@ vim.lsp.config("hls", {
   end,
 })
 
+vim.lsp.config("tinymist", {
+  cmd = { "tinymist" },
+  filetypes = { "typst" },
+  root_dir = function(bufnr, on_dir)
+    -- fall back to the file's directory for bare single-file docs
+    local fname = vim.api.nvim_buf_get_name(bufnr)
+    on_dir(vim.fs.root(fname, { ".git" }) or vim.fs.dirname(fname))
+  end,
+})
+
 vim.lsp.config("ty", {
   cmd = { "ty", "server" },
   filetypes = { "python" },
   -- fall back to the file's directory for bare single-file scripts
   root_dir = function(bufnr, on_dir)
     local fname = vim.api.nvim_buf_get_name(bufnr)
-    on_dir(vim.fs.root(fname, { "ty.toml", "pyproject.toml", "setup.py", "setup.cfg", "requirements.txt", ".git" })
-      or vim.fs.dirname(fname))
+    on_dir(
+      vim.fs.root(fname, { "ty.toml", "pyproject.toml", "setup.py", "setup.cfg", "requirements.txt", ".git" })
+        or vim.fs.dirname(fname)
+    )
   end,
 })
 
@@ -297,6 +309,7 @@ vim.lsp.enable({
   "hls",
   "ty",
   "ruff",
+  "tinymist",
 })
 
 vim.lsp.inlay_hint.enable(true)

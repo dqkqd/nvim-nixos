@@ -61,6 +61,10 @@ inputs: {
         # python
         ty
         ruff
+
+        # typst
+        tinymist
+        typstyle
       ];
       lazy = true;
       data = with pkgs.vimPlugins; [
