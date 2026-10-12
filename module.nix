@@ -57,6 +57,7 @@ inputs: {
         hlint
 
         cmake-format
+        taplo
 
         # python
         ty

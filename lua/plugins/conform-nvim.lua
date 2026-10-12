@@ -53,6 +53,7 @@ return {
         haskell = { "fourmolu" },
         python = { "ruff_organize_imports", "ruff_format" },
         typst = { "typstyle" },
+        toml = { "taplo" },
         yaml = { "yamlfmt" },
       },
 
