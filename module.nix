@@ -98,6 +98,7 @@ inputs: {
         nvim-ts-autotag
         nvim-web-devicons
         obsidian-nvim
+        lean-nvim
         persistence-nvim
         rustaceanvim
         snacks-nvim
