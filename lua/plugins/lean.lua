@@ -4,6 +4,9 @@ return {
   after = function()
     require("lean").setup({
       mappings = true,
+      infoview = {
+        orientation = "vertical",
+      },
     })
   end,
 }
