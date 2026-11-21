@@ -3,6 +3,7 @@ local set = vim.keymap.set
 
 -- luacheck: push ignore
 -- stylua: ignore start
+set("n", "<leader>q", "<cmd>qa<CR>", {desc = "Quit all"})
 set("n", "<Esc>", "<cmd>nohlsearch<CR>")
 set("v", "J", ":m '>+1<CR>gv=gv", { desc = "Moves Line Down" })
 set("v", "K", ":m '<-2<CR>gv=gv", { desc = "Moves Line Up" })
