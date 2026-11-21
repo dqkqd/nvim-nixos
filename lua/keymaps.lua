@@ -15,10 +15,6 @@ set("n", "N", "Nzzzv", { desc = "Previous Search Result" })
 set("n", "k", "v:count == 0 ? 'gk' : 'k'", { expr = true, silent = true })
 set("n", "j", "v:count == 0 ? 'gj' : 'j'", { expr = true, silent = true })
 
--- Diagnostic keymaps
-set("n", "<leader>e", vim.diagnostic.open_float, { desc = "Open floating diagnostic message" })
-set("n", "<leader>q", vim.diagnostic.setloclist, { desc = "Open diagnostics list" })
-
 set({ "v", "x", "n" }, "<leader>y", '"+y', { noremap = true, silent = true, desc = "Yank to clipboard" })
 set({ "n", "v", "x" }, "<leader>Y", '"+yy', { noremap = true, silent = true, desc = "Yank line to clipboard" })
 set({ "n", "v", "x" }, "<leader>p", '"+p', { noremap = true, silent = true, desc = "Paste from clipboard" })
@@ -77,6 +73,8 @@ end
 set("n", "<leader>cd", vim.diagnostic.open_float, { desc = "Line Diagnostics" })
 set("n", "]d", diagnostic_goto(true), { desc = "Next Diagnostic" })
 set("n", "[d", diagnostic_goto(false), { desc = "Prev Diagnostic" })
+set("n", "<leader>E", vim.diagnostic.open_float, { desc = "Open floating diagnostic message" })
+set("n", "<leader>D", vim.diagnostic.setloclist, { desc = "Open diagnostics list" })
 
 
 -- grugfar
