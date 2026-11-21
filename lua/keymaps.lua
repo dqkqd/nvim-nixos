@@ -11,11 +11,6 @@ set("n", "<C-u>", "<C-u>zz", { desc = "Scroll Up" })
 set("n", "n", "nzzzv", { desc = "Next Search Result" })
 set("n", "N", "Nzzzv", { desc = "Previous Search Result" })
 
-set("n", "<leader><leader>[", "<cmd>bprev<CR>", { desc = "Previous buffer" })
-set("n", "<leader><leader>]", "<cmd>bnext<CR>", { desc = "Next buffer" })
-set("n", "<leader><leader>l", "<cmd>b#<CR>", { desc = "Last buffer" })
-set("n", "<leader>w", "<cmd>bdelete<CR>", { desc = "delete buffer" })
-
 -- Remap for dealing with word wrap
 set("n", "k", "v:count == 0 ? 'gk' : 'k'", { expr = true, silent = true })
 set("n", "j", "v:count == 0 ? 'gj' : 'j'", { expr = true, silent = true })
@@ -64,6 +59,7 @@ set("n", "<leader>6", "<cmd>BufferLineGoToBuffer 6<cr>", { desc = "Go to buffer 
 set("n", "<leader>7", "<cmd>BufferLineGoToBuffer 7<cr>", { desc = "Go to buffer 7" })
 set("n", "<leader>8", "<cmd>BufferLineGoToBuffer 8<cr>", { desc = "Go to buffer 8" })
 set("n", "<leader>9", "<cmd>BufferLineGoToBuffer 9<cr>", { desc = "Go to buffer 9" })
+set("n", "<leader>w", "<cmd>bdelete<CR>", { desc = "delete buffer" })
 
 -- copy relative path
 set('n', '<leader>cp', function() vim.fn.setreg('+', vim.fn.expand('%:.')) end, { desc = 'Copy relative path' })
