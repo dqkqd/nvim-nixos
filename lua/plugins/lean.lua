@@ -5,7 +5,7 @@ return {
     require("lean").setup({
       mappings = true,
       infoview = {
-        orientation = "vertical",
+        orientation = "horizontal",
       },
     })
   end,
